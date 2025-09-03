@@ -75,7 +75,6 @@ function App() {
             </div>
             <div>
               <h1 className="text-2xl font-bold text-gray-900">Email Analysis Tool</h1>
-              <p className="text-gray-600">Analyze email routing and ESP detection</p>
             </div>
           </div>
         </div>
